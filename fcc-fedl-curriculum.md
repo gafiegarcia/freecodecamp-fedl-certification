@@ -10,13 +10,13 @@ last updated: 2026-11-04
   - [Lab] Build a Reusable Footer (01)
   - [Theory] Working with Data in React
   - [Workshop] Build a Reusable Profile Card Component
-  - [Lab] Build a Mood Board
+  - [Lab] Build a Mood Board (02)
   - [Review] React Basics Review
   - [Quiz] React Basics Quiz
 - **React State, Hooks, and Routing**
   - [Theory] Working with State and Responding to Events in React
   - [Workshop] Toggle Text App
-  - [Lab] Build a Color Picker App
+  - [Lab] Build a Color Picker App (03)
   - [Theory] Understanding Effects and Referencing Values in React
   - [Workshop] Build a Fruit Search App
   - [Lab] Build a One-Time Password Generator

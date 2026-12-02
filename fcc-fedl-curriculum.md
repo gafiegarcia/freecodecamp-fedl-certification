@@ -7,7 +7,7 @@ last updated: 2026-11-04
 - **React Fundamentals**
   - [Theory] Introduction to JavaScript Libraries and Frameworks
   - [Workshop] Build a Reusable Mega Navbar
-  - [Lab] Build a Reusable Footer (001)
+  - [Lab] Build a Reusable Footer (01)
   - [Theory] Working with Data in React
   - [Workshop] Build a Reusable Profile Card Component
   - [Lab] Build a Mood Board

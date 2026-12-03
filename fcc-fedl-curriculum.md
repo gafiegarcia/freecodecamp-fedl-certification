@@ -19,7 +19,7 @@ last updated: 2026-11-04
   - [Lab] Build a Color Picker App (03)
   - [Theory] Understanding Effects and Referencing Values in React
   - [Workshop] Build a Fruit Search App
-  - [Lab] Build a One-Time Password Generator
+  - [Lab] Build a One-Time Password Generator (04)
   - [Review] React State and Hooks Review
   - [Quiz] React State and Hooks Quiz
   - [Theory] Working with Forms in React

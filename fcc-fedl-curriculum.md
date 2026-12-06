@@ -1,6 +1,8 @@
 # freeCodeCamp Front-End Development Libraries Certification (v9) — Curriculum
 
-last updated: 2026-11-04
+Last updated : 2026-11-04
+
+(Index marker updates like `(xx)` for done projects don't update this date, only actual updates following changes to fCC curriculum)
 
 ## Front-End Development Libraries
 

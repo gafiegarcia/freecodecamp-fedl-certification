@@ -26,7 +26,7 @@ Last updated : 2026-11-04
   - [Quiz] React State and Hooks Quiz
   - [Theory] Working with Forms in React
   - [Workshop] Build a Superhero Application Form
-  - [Lab] Build an Event RSVP
+  - [Lab] Build an Event RSVP (05)
   - [Theory] Working with Data Fetching and Memoization in React
   - [Workshop] Build a Shopping List App
   - [Theory] Routing, React Frameworks, and Dependency Management Tools

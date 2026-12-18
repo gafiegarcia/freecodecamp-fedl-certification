@@ -5,7 +5,7 @@ calculation (not that the conversion is heavy that this has any
 significant on performance, but definitely great practice on using the
 hook).
 
-review-notes copy-pasted as is.
+review-notes copy-pasted as is. redemption done in ./revised/.
 
 ## Edits to boilerplate
 

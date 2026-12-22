@@ -1,6 +1,6 @@
 # freeCodeCamp Front-End Development Libraries Certification (v9) — Curriculum
 
-Last updated : 2026-11-04
+Last updated : 2026-12-23
 
 (Index marker updates like `(xx)` for done projects don't update this date, only actual updates following changes to fCC curriculum)
 
@@ -33,8 +33,8 @@ Last updated : 2026-11-04
   - [Theory] React Strategies and Debugging
   - [Review] React Forms, Data Fetching and Routing Review
   - [Quiz] React Forms, Data Fetching and Routing Quiz
-- **[Certification Project] Build a Currency Converter**
-- **[Certification Project] Build a Tic-Tac-Toe Game**
+- **[Optional Exam Prep Project] Build a Currency Converter (06)**
+- **[Optional Exam Prep Project] Build a Tic-Tac-Toe Game (07)**
 - **Performance**
   - [Theory] Understanding Performance in Web Applications
   - [Review] Web Performance Review
@@ -51,7 +51,7 @@ Last updated : 2026-11-04
   - [Lab] Build a Music Shopping Cart Page
   - [Review] CSS Libraries and Frameworks Review
   - [Quiz] CSS Libraries and Frameworks Quiz
-- **[Certification Project] Design a Photography Exhibit**
+- **[Optional Exam Prep Project] Design a Photography Exhibit**
 - **TypeScript Fundamentals**
   - [Theory] Introduction to TypeScript
   - [Workshop] Build a Type Safe User Profile
@@ -67,8 +67,8 @@ Last updated : 2026-11-04
   - [Workshop] Build a Football Player Card Builder
   - [Review] TypeScript Review
   - [Quiz] TypeScript Quiz
-- **[Certification Project] Build a Flashcard Quiz App**
-- **[Certification Project] Build a Digital Pet Game**
+- **[Optional Exam Prep Project] Build a Flashcard Quiz App**
+- **[Optional Exam Prep Project] Build a Digital Pet Game**
 - **[Review] Front-End Libraries Review**
 
 ### Front-End Development Libraries Certification Exam
